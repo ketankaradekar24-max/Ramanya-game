@@ -1,0 +1,6 @@
+{
+  "name": "Ramayana: The Epic of Dharma",
+  "description": "Playable 3D third-person action-adventure Phase 1 prototype set in the Forest of Dandaka, featuring Lord Rama, archery combat, physics, enemy AI, and cross-platform controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
